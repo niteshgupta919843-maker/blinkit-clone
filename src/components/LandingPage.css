@@ -1,0 +1,134 @@
+
+body {
+  padding-top: 100px;
+  margin: 0;
+  font-family: sans-serif;
+ 
+}
+
+.hero-wrapper {
+  width: 85%;
+  margin-left:110px ;
+
+  box-sizing: border-box;
+  
+}
+
+.hero-banner {
+  background: #44aa44;
+ 
+  border-radius: 22px;
+  padding: 40px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  background-image: url("../assets/paanbaner.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+  margin: 0;
+}
+.hero-text p {
+  margin: 10px 0 20px;
+  font-size: 17px;
+}
+.hero-btn {
+  background: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+
+.category-row {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.cat-card {
+  border-radius: 20px;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+}
+
+.cat-text h2 {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+.cat-text p,
+.cat-text ul {
+  margin: 0 0 15px;
+  font-size: 16px;
+  list-style: unset;
+}
+.cat-btn {
+  background: #fff;
+  color: #000;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+
+.cat-img {
+  width: 120px;
+  object-fit: contain;
+    height: auto;
+  background: transparent ;
+}
+
+.cat-img {
+  mix-blend-mode: multiply;
+  filter: brightness() contrast(1.2);
+}
+
+
+.blue {
+   background: #3949e4;
+background-image: url("../assets/Printout.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat; 
+}
+
+
+.teal {
+   background: #10b9b9; 
+  background-image: url("../assets/pharmacy.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  }
+
+.yellow {
+   background: #f7c52c; color: #000; 
+   background: url("../assets/pet\ c.jpg");
+   background-size:cover ;
+   background-position: center;
+   background-repeat: no-repeat;
+  }
+.grey {
+   background: #e6eaef;
+    color: #000;
+    background: url(../assets/baby\ care.png);
+    background-size:cover ;
+    background-position: center;
+    background-repeat: no-repeat;
+   }
+
+
